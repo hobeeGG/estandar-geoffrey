@@ -1,0 +1,56 @@
+{
+  "ejemplo": true,
+  "fecha": "26/11/2026",
+  "perfil": {
+    "grado": "Pregrado",
+    "carrera": "Enfermería",
+    "tipo_trabajo": "Tesis",
+    "tipo_estudio": "Relacional",
+    "poblacion_contexto": "Estudiantes de una universidad de Lima",
+    "acceso": "Ya lo tiene",
+    "instrumento_estandarizado": "Obligatorio",
+    "tecnica": "Encuesta"
+  },
+  "tema": "Relación entre el estrés académico y el rendimiento académico en estudiantes de enfermería de una universidad de Lima",
+  "variables": [
+    {"nombre": "Estrés académico", "rol": "Variable 1"},
+    {"nombre": "Rendimiento académico", "rol": "Variable 2"}
+  ],
+  "relacion": "Relacional",
+  "metodologia": {
+    "tipo": "Básica",
+    "diseno": "No experimental",
+    "nivel": "Relacional",
+    "enfoque": "Cuantitativo",
+    "temporalidad": "Transversal",
+    "tecnica": "Encuesta"
+  },
+  "poblacion": {"estimada": 300, "minimo": 50, "unidad": "estudiantes"},
+  "instrumentos": [
+    {"variable": "Estrés académico", "nombre": "Nombre del instrumento (SIGLA)", "tipo": "Escala", "dimensiones": 3, "items": 21, "validacion": "Autor, año", "enlace": ""},
+    {"variable": "Rendimiento académico", "nombre": "Nombre del instrumento (SIGLA)", "tipo": "Cuestionario", "dimensiones": 4, "items": 25, "validacion": "Autor, año", "enlace": ""}
+  ],
+  "antecedentes": {
+    "internacionales": [
+      {"autor": "Autor et al., 2023", "lugar": "España", "variables": "Estrés académico y rendimiento", "metodologia": "Relacional, transversal", "enlace": ""},
+      {"autor": "Autor y Autor, 2022", "lugar": "México", "variables": "Estrés académico y rendimiento", "metodologia": "Relacional, transversal", "enlace": ""},
+      {"autor": "Autor, 2021", "lugar": "Chile", "variables": "Estrés académico y rendimiento", "metodologia": "Correlacional, no experimental", "enlace": ""}
+    ],
+    "nacionales": [
+      {"autor": "Autor y Autor, 2024", "lugar": "Lima", "variables": "Estrés académico y rendimiento", "metodologia": "Relacional, transversal", "enlace": ""},
+      {"autor": "Autor et al., 2023", "lugar": "Arequipa", "variables": "Estrés académico y rendimiento", "metodologia": "Relacional, transversal", "enlace": ""},
+      {"autor": "Autor, 2022", "lugar": "Trujillo", "variables": "Estrés académico y rendimiento", "metodologia": "Correlacional, no experimental", "enlace": ""}
+    ]
+  },
+  "autores_base": [
+    {"variable": "Estrés académico", "clasico": "Autor clásico", "actualizador": "Autor que lo actualiza", "enlace": ""},
+    {"variable": "Rendimiento académico", "clasico": "Autor clásico", "actualizador": "Autor que lo actualiza", "enlace": ""}
+  ],
+  "veredicto": {
+    "nivel": "con_ajustes",
+    "ajustes": [
+      "Ampliar la población a una segunda sede para asegurar la muestra.",
+      "Confirmar con el docente que el instrumento elegido es aceptado."
+    ]
+  }
+}

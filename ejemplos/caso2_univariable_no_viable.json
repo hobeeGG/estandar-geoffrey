@@ -1,0 +1,50 @@
+{
+  "ejemplo": true,
+  "fecha": "26/11/2026",
+  "perfil": {
+    "grado": "Maestría",
+    "carrera": "Gestión en salud",
+    "tipo_trabajo": "Tesis",
+    "tipo_estudio": "Descriptivo",
+    "poblacion_contexto": "Personal de un centro de salud de Cusco",
+    "acceso": "Lo puede gestionar",
+    "instrumento_estandarizado": "Obligatorio",
+    "tecnica": "Encuesta"
+  },
+  "tema": "Nivel de satisfacción laboral del personal de un centro de salud de Cusco",
+  "variables": [
+    {"nombre": "Satisfacción laboral", "rol": "Variable"}
+  ],
+  "metodologia": {
+    "tipo": "Básica",
+    "diseno": "No experimental",
+    "nivel": "Descriptivo",
+    "enfoque": "Cuantitativo",
+    "temporalidad": "Transversal",
+    "tecnica": "Encuesta"
+  },
+  "poblacion": {"estimada": 32, "minimo": 50, "unidad": "trabajadores", "nota": "La población no alcanza el mínimo exigido para un estudio descriptivo."},
+  "instrumentos": [
+    {"variable": "Satisfacción laboral", "sin_instrumento": true, "nota": "No se encontró un instrumento estandarizado en Perú con 3 o más dimensiones y validez de 15 años o menos."}
+  ],
+  "antecedentes": {
+    "internacionales": [
+      {"autor": "Autor et al., 2023", "lugar": "Colombia", "variables": "Satisfacción laboral en personal de salud", "metodologia": "Descriptivo, transversal", "enlace": ""},
+      {"autor": "Autor, 2022", "lugar": "Ecuador", "variables": "Satisfacción laboral en personal de salud", "metodologia": "Descriptivo, transversal", "enlace": ""}
+    ],
+    "nacionales": [
+      {"autor": "Autor y Autor, 2023", "lugar": "Cusco", "variables": "Satisfacción laboral en personal de salud", "metodologia": "Descriptivo, transversal", "enlace": ""}
+    ]
+  },
+  "autores_base": [
+    {"variable": "Satisfacción laboral", "clasico": "Autor clásico", "actualizador": "Autor que lo actualiza", "enlace": ""}
+  ],
+  "veredicto": {
+    "nivel": "no_viable",
+    "ajustes": [
+      "Ampliar la población a otros centros de salud de la red para superar el mínimo.",
+      "Cambiar la variable por una con instrumento estandarizado en Perú.",
+      "Volver a la etapa de propuestas con otro tema."
+    ]
+  }
+}
