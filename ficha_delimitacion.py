@@ -18,7 +18,6 @@ from render import html_a_pdf
 PERFIL = [  # clave, etiqueta, ícono
     ("grado", "Grado", "grado"),
     ("carrera", "Carrera o programa", "carrera"),
-    ("tipo_trabajo", "Tipo de trabajo", "trabajo"),
     ("tipo_estudio", "Tipo de estudio", "estudio"),
     ("poblacion_contexto", "Población y contexto", "personas"),
     ("acceso", "Acceso a la población", "candado"),
